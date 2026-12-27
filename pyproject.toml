@@ -1,0 +1,13 @@
+[project]
+name = "foundry-agent"
+version = "0.1.0"
+description = "Semantic Kernel + Playwright automator for upGrad Azure Lab -> Foundry provisioning"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "semantic-kernel>=1.9.0",
+    "playwright>=1.45.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+package = false
